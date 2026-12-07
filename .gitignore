@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+
+# Arquivos enviados por usuários: nunca publicar documentos reais
+/uploads/
